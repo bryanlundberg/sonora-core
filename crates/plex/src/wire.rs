@@ -78,9 +78,10 @@ pub struct Item {
     pub playlist_item_id: Option<i64>,
     #[serde(rename = "Media")]
     pub media: Vec<Media>,
+    /// Whether an album is a full one, an EP or a single. A listing of albums leaves it out.
     #[serde(rename = "Format")]
     pub format: Vec<Tag>,
-    /// What else an album is beside its format, such as a compilation or a live album.
+    /// What else an album is, such as live or a compilation. A listing leaves it out too.
     #[serde(rename = "Subformat")]
     pub subformat: Vec<Tag>,
     /// The broad genres of an artist or an album.
